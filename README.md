@@ -1,33 +1,28 @@
-# PELAGIC — THE RETURN PULSE
+# AFTERLIGHT: SHARD CITY
 
-An original first-person 3D deduction mystery set inside the NEREID-6 deep-sea research station, 4,812 metres below the surface.
+A third-person, mobile-first 3D action game built as a browser experience. Designed for touch controls, with keyboard support.
 
 ## Play
-
-Once GitHub Pages finishes deploying, open:
-
-https://omg20200.github.io/pelagic-return-pulse./
-
-The game is a self-contained HTML/WebGL experience. It does not load external libraries.
+Open the GitHub Pages site in Safari or another modern browser with WebGL enabled. Landscape is recommended for the clearest combat view; portrait is supported.
 
 ## Controls
+- Left virtual stick: move
+- Drag the 3D world: rotate the camera
+- STRIKE: three-hit energy blade combo
+- DASH: quick evasive burst
+- PULSE: area attack that consumes core energy
+- Keyboard: WASD / arrow keys, J to strike, Shift to dash, Q to pulse, Esc to pause
 
-### Desktop
-- **W A S D** — move
-- **Drag the mouse over the scene** — look around
-- **E** or **Space** — inspect a highlighted object
-- **J** — field notes
-- **B** — deduction board
-- **M** — site map
+## Features
+- Procedural 3D neon-city arena, textured skyline, rain, fog, lighting and bloom
+- Third-person character rig with animated movement
+- Multiple enemy archetypes and escalating waves
+- Warden boss encounter every third wave
+- Combo melee, dash, area pulse and enemy projectiles
+- XP, level-ups, selectable upgrades, collectible shards and local save data
+- Responsive touch HUD and installable web-app shell
 
-### iPhone / touch
-- Use the directional pad at the bottom-left to move.
-- Drag directly on the 3D scene to look around.
-- Tap **INSPECT** when an object is highlighted.
-- Use Field Notes, Deduction and Site Map from the on-screen controls.
+## Technology
+Three.js WebGL renderer, post-processing bloom, vanilla JavaScript, CSS touch UI, Web Audio generated sound effects and localStorage progression.
 
-## Objective
-
-Reconstruct the incident by comparing the station's physical records, telemetry and contradictory reports. Collect the records, complete the deduction board, then investigate the Abyssal Array.
-
-Progress is saved in the browser's local storage.
+The first load requires an internet connection to retrieve Three.js from jsDelivr and the optional display font from Google Fonts.
