@@ -1,0 +1,12 @@
+{
+  "name": "AFTERLIGHT: SHARD CITY",
+  "short_name": "AFTERLIGHT",
+  "description": "A third-person mobile action experience in a neon lost city.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070914",
+  "theme_color": "#070914",
+  "orientation": "any",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
